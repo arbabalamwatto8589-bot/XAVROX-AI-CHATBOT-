@@ -1,0 +1,6 @@
+{
+  "name": "XAVROX AI CHAT",
+  "description": "A clean, fast AI chatbot supporting Roman Urdu, Urdu, and English conversations powered by Google Gemini with live Tavily web search, app/website building, voice mode, and HD image generation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
